@@ -1,0 +1,20 @@
+{
+  "name": "roadcase",
+  "displayName": "RoadCase",
+  "version": "1.0.0",
+  "description": "Tour management in Claude: read your RoadCase calendar, show-day schedules, venues, hotels, setlists and to-dos, and build day sheets and week-ahead briefings.",
+  "author": {
+    "name": "Lab94",
+    "email": "thomas@roadcase.app",
+    "url": "https://roadcase.app"
+  },
+  "homepage": "https://roadcase.app/connect-ai",
+  "repository": "https://github.com/lab94lbk/roadcase-claude-plugin",
+  "license": "MIT",
+  "keywords": ["touring", "music", "tour-management", "calendar", "roadcase"],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://roadcase.app/connect-ai",
+  "supportUrl": "mailto:thomas@roadcase.app",
+  "privacyPolicyUrl": "https://roadcase.app/privacy-policy",
+  "termsOfServiceUrl": "https://roadcase.app/terms-of-service"
+}

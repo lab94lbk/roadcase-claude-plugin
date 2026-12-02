@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roadcase": {
+      "type": "http",
+      "url": "https://roadcase.app/mcp/connector"
+    }
+  }
+}
