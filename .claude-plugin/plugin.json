@@ -1,8 +1,8 @@
 {
   "name": "roadcase",
   "displayName": "RoadCase",
-  "version": "1.0.1",
-  "description": "Tour management in Claude: read your RoadCase calendar, show-day schedules, venues, hotels, setlists and to-dos, and build day sheets and week-ahead briefings.",
+  "version": "1.1.0",
+  "description": "Tour management in Claude: read your RoadCase calendar, show-day schedules, venues, hotels, setlists and to-dos, import venue advances, and build day sheets and week-ahead briefings.",
   "author": {
     "name": "Lab94",
     "email": "thomas@roadcase.app",
